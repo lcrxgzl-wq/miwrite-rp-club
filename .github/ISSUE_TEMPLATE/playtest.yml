@@ -1,0 +1,28 @@
+name: 留一句试玩感受
+description: 哪句话最像你的角色？哪句话让你出了戏？
+title: "我玩到这里时……"
+body:
+  - type: textarea
+    id: moment
+    attributes:
+      label: 你说了什么，角色怎么接的？
+      description: 用你自己的话描述一刻就好。这里是公开留言，私设和原始对话可以自己保留。
+    validations:
+      required: true
+  - type: dropdown
+    id: path
+    attributes:
+      label: 怎么开始的？（选填）
+      options:
+        - 上传 Word
+        - 粘贴了设定
+        - 官网免登录预设试读
+  - type: dropdown
+    id: source
+    attributes:
+      label: 在哪里看到的？（选填）
+      options:
+        - miwrite 官网
+        - B 站
+        - GitHub
+        - 朋友分享或其他地方
