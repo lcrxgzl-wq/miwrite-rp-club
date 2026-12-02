@@ -10,8 +10,8 @@
 
 你可以提那张神秘戏票，也可以只问弟弟桥头的烧饼。想玩点别的？把你自己的角色丢进来。给对方加一个只有你们知道的小习惯，过几轮再找个由头，看他还记不记得。
 
-我们拿这份 Word 做过一场 31 轮的模型实测。第 11 轮，测试玩家想吃卖相难看的烧饼。沈照跟摊主说：“老陈，两个。这只边塌的给她。”但第 10 轮，玩家明明已经安置好纸箱，沈照还是把手里的箱子换了个边。玩家和沈照在这次测试里都由 AI 扮演。
+[看 42 秒伞铺对话实录（MP4）](https://github.com/lcrxgzl-wq/miwrite-rp-club/releases/download/wave-1/wutong-playtest.mp4)。我们拿这份 Word 做过一场 31 轮的模型实测。第 11 轮，测试玩家想吃卖相难看的烧饼。沈照跟摊主说：“老陈，两个。这只边塌的给她。”但第 10 轮，玩家明明已经安置好纸箱，沈照还是把手里的箱子换了个边。玩家和沈照在这次测试里都由 AI 扮演。
 
-**你最想留下他哪一句？哪句让你一下出了戏？** [给 miwrite 留一句试玩反馈](https://github.com/lcrxgzl-wq/miwrite-rp-club/issues/new?template=playtest.yml)。用自己的话描述就行。GitHub 留言公开可见，私设和聊天记录可以自己保留。
+**你最想留下他哪一句？哪句让你一下出了戏？** [给 miwrite 留一句试玩反馈](https://github.com/lcrxgzl-wq/miwrite-rp-club/issues/new?template=playtest.yml)。也可以在 miwrite 的 RP 工作台点「投诉与反馈」，直接告诉团队。用自己的话描述就行。GitHub 留言公开可见，私设和聊天记录可以自己保留。
 
 ![Word 实测第一轮。许榆进门讨水，沈照兑了温水，说凳子擦过了。](images/wutong.png)
